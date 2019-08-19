@@ -1,54 +1,58 @@
-Adoption
-================================================================================
+⚠️ This page may be outdated
+
+Support Matrix
+===============================================================================
 :heavy_check_mark: = supported
 :white_check_mark: = partially supported
 :x: = won't fix
+:question: = unknown
+
 
 
 | Application                            | Supported        | Since            |
 |---------------------------------------:|:----------------:|:----------------:|
-|aerc                                    |
-|antimicro                               |
-|aria2                                   |
-|asunder                                 |
-|binwalk                                 |
-|Blender                                 |
+|aerc                                    |:heavy_check_mark:|
+|antimicro                               |:heavy_check_mark:|
+|[aria2](#aria2)                         |:heavy_check_mark:| 2015-06-02       |
+|asunder                                 |:heavy_check_mark:|
+|binwalk                                 |:heavy_check_mark:|
+|Blender                                 |:heavy_check_mark:|
 |[calibre](#calibre)                     |:heavy_check_mark:|
-|Chromium                                |
-|citra-git                               |
-|Composer                                |
-|d-feet                                  |
+|Chromium                                |:heavy_check_mark:|
+|citra-git                               |:heavy_check_mark:|
+|Composer                                |:heavy_check_mark:|
+|d-feet                                  |:heavy_check_mark:|
 |[dconf](#dconf)                         |:heavy_check_mark:|
-|Dolphin emulator                        |
-|dr14_tmeter                             |
-|dunst                                   |
+|Dolphin emulator                        |:heavy_check_mark:|
+|dr14_tmeter                             |:heavy_check_mark:|
+|dunst                                   |:heavy_check_mark:|
 |[dwb](#dwb)                             |:heavy_check_mark:|
 |[fish](#fish)                           |:heavy_check_mark:|
-|fontconfig                              |
-|fontforge                               |
-|freerdp                                 |
-|Gajim                                   |
-|gconf                                   |
-|GIMP                                    |
-|Git                                     |
-|GStreamer                               |
-|GTK 3                                   |
-|htop                                    |
-|i3                                      |
-|i3status                                |
-|imagemagick                             |
-|Inkscape                                |
-|latexmk (in texlive-core)               |
-|lftp                                    |
-|lgogdownloaderAUR                       |
-|LibreOffice                             |
-|Streamlink                              |
-|llpp                                    |
-|mc                                      |
-|Mercurial                               |
-|msmtp                                   |
-|mesa                                    |
-|milkytracker                            |
+|fontconfig                              |:heavy_check_mark:|
+|fontforge                               |:heavy_check_mark:|
+|freerdp                                 |:heavy_check_mark:|
+|Gajim                                   |:heavy_check_mark:|
+|gconf                                   |:heavy_check_mark:|
+|GIMP                                    |:heavy_check_mark:|
+|Git                                     |:heavy_check_mark:|
+|GStreamer                               |:heavy_check_mark:|
+|GTK 3                                   |:heavy_check_mark:|
+|htop                                    |:heavy_check_mark:|
+|i3                                      |:heavy_check_mark:|
+|i3status                                |:heavy_check_mark:|
+|imagemagick                             |:heavy_check_mark:|
+|Inkscape                                |:heavy_check_mark:|
+|latexmk (in texlive-core)               |:heavy_check_mark:|
+|lftp                                    |:heavy_check_mark:|
+|lgogdownloaderAUR                       |:heavy_check_mark:|
+|LibreOffice                             |:heavy_check_mark:|
+|Streamlink                              |:heavy_check_mark:|
+|llpp                                    |:heavy_check_mark:|
+|mc                                      |:heavy_check_mark:|
+|Mercurial                               |:heavy_check_mark:|
+|msmtp                                   |:heavy_check_mark:|
+|mesa                                    |:heavy_check_mark:|
+|milkytracker                            |:heavy_check_mark:|
 |mpd                                     |
 |mpv                                     |
 |mutt                                    |
@@ -105,6 +109,8 @@ Adoption
 |xmonad                                  |
 |xsel                                    |
 |yarn                                    |
+
+
 |Application                             |
 |abook                                   |
 |ack                                     |
@@ -202,6 +208,8 @@ Adoption
 |xinit                                   |
 |xorg-xrdb                               |
 |z                                       |
+
+
 |Application                             |
 |adb                                     |
 |AMule                                   |
@@ -286,6 +294,8 @@ Adoption
 |zsh                                     |
 
 
+Details
+===============================================================================
 
 calibre
 --------------------------------------------------------------------------------
